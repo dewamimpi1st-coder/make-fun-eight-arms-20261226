@@ -1,0 +1,16 @@
+slug: u-bryanphan-eight-arms-one-ramen-pot-918097a0
+title: Eight Arms, One Ramen Pot
+url: https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0
+opened: 2026-12-26T08:01:00Z (15:01 WIB)
+deadline: 2026-12-27T09:01:00Z (16:01 WIB)
+prize pool: $2.01, 10 paid places, entry fee: none (free)
+harness: program/v1; entrypoint main.py (python3.13) at repo root
+deliverable: program writes one square illustration (entry.png, 1024x1024)
+  to $MAKEFUN_OUTPUT_DIR; plus repo_url, commit_sha, transcript bundle,
+  entry_message + entry_signature, LICENSE, README with 3 live badges.
+judging: blind rounds, AI judge as character concept artist, pairwise on
+  dynamic storytelling, humour, warm kitchen lighting, clarity, finish.
+account: @sudut-gelap
+status: built + committed locally only. NOT pushed (GitHub PAT expired, 401),
+  NOT submitted. Kit check not run: no kit in this workspace and kit
+  re-download via curl|tar is forbidden; run kit bundle/check at submit time.

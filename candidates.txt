@@ -1,0 +1,21 @@
+Bounty: Eight Arms, One Ramen Pot (u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+Format: program writes ONE square illustration (1024x1024 PNG), judged pairwise
+on dynamic storytelling, humour, warm kitchen lighting, clarity, finish.
+
+Candidate A "Rush Hour, Eight Hands": octopus center, all 8 arms doing distinct
+jobs (ladle, noodle strainer, scallion chop, egg crack, service bell, handing
+bowl to frog, brow wipe, ticket spike); cat/rabbit/frog customers; lanterns.
+Candidate B "The Noodle Lift": one arm lifts towering noodle column, steam
+tornado, customers look up; strong focal point, fewer actions.
+Candidate C "Last Bowl of the Night": closing time, serves tiny mouse, calm;
+warm but not busy/bustling as brief requires.
+
+My scores (/10):        A 9.0 | B 8.0 | C 6.5
+Gemini (gemini-3-flash-preview): A 9 | B 7 | C 5  -> Winner A
+OpenRouter free (nvidia/nemotron-3.5-lightning:free): A 9 | B 7 | C 5 -> Winner A
+Z.ai GLM Flash (glm-4.7-flash): HTTP 429 overloaded, 3 attempts, no score.
+
+Chosen: A. Final title: "Rush Hour, Eight Hands".
+Duplicate check: leaderboard is blind (placements after finalize, 18 entries,
+no titles/images visible via API), so no direct comparison possible; concept
+is original to this session.
